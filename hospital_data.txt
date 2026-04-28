@@ -1,0 +1,20 @@
+CityCare,Nashik,32,3.4,3333333333,Dr. Singh,1584
+MediLife,Chennai,23,4.9,4444444444,Dr. Iyer,2486
+HealthFirst,Pune,13,3.5,9876543210,Dr. Patil,3708
+LifeSpring,Nashik,91,3.1,9123456780,Dr. Rao,1248
+CareWell,Bangalore,73,4.9,3333333333,Dr. Mehta,2265
+NovaMed,Sangamner,37,2.9,8888888888,Dr. Kapoor,1019
+PulsePoint,Aurangabad,62,2.6,3333333333,Dr. Deshmukh,1785
+CureTrust,Nashik,63,4.8,4444444444,Dr. Rao,3938
+Healing Hands,Bangalore,13,4.5,3333333333,Dr. Joshi,3089
+VitalAid,Pune,60,4.6,4444444444,Dr. Patil,3272
+HopeBridge,Aurangabad,28,2.6,8888888888,Dr. Patil,4014
+Sunrise Hospital,Mumbai,54,4.9,9090909090,Dr. Mehta,1989
+EverCare,Chennai,36,4.6,4444444444,Dr. Singh,1672
+PrimeHealth,Hyderabad,62,2.8,8888888888,Dr. Rao,2172
+SilverLine,Sangamner,55,4.8,9988776655,Dr. Kapoor,2944
+SafeLife,Nashik,42,4.6,8888888888,Dr. Sharma,3206
+HealMore,Aurangabad,52,2.6,8888888888,Dr. Mehta,3347
+BrightCare,Hyderabad,57,2.5,6666666666,Dr. Patil,2484
+TrustMed,Delhi,61,3.8,9123456780,Dr. Kapoor,4388
+FortisWell,Nagpur,60,3.7,4444444444,Dr. Sharma,4391
